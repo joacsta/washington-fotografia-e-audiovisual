@@ -9,7 +9,7 @@
      ------------------------------------------------------- */
   const CONFIG = {
     // Número no formato internacional, somente dígitos: 55 + DDD + número
-    whatsapp: "5511999999999",
+    whatsapp: "5561998602517",
     messages: {
       hero: "Olá, Washington! Vi seu portfólio e gostaria de conversar sobre um projeto.",
       deck: "Olá, Washington! Gostaria de solicitar o deck de projetos selecionados.",
